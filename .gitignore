@@ -1,3 +1,9 @@
+# Terraform
+.terraform
+.terraform*
+terraform.tfstate
+terraform.tfstate*
+
 # Logs
 logs
 *.log
