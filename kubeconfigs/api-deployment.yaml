@@ -17,7 +17,7 @@ spec:
        ver: v1.0
    spec:
      containers:
-     - image: your-docker-hub-id/events-api:v1.0
+     - image: sethusurya/events-api:v1.0
        name: events-api
        ports:
        - containerPort: 8082
