@@ -3,7 +3,6 @@ on:
   push:
     branches: [main]
 
-
 # *********************
 # TODO: Update the 3 variables below to match your region
 # EKS cluster name and ECR repository name
