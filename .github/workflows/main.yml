@@ -9,6 +9,7 @@ on:
 # Nothing else to change in this file 
 # *********************
 env:
+  AWS_REGION_1: us-east-1
   AWS_REGION: us-east-2
   EKS_CLUSTER_NAME: sethusurya-eks-cluster
   ECR_REPOSITORY: sethusurya/events-website
@@ -35,7 +36,7 @@ jobs:
       with:
         aws-access-key-id: ${{ secrets.AWS_ACCESS_KEY_ID }}
         aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
-        aws-region: ${{ env.AWS_REGION }}
+        aws-region: ${{ env.AWS_REGION_1 }}
 
     # Login to Amazon ECR
     - name: Login to Amazon ECR
