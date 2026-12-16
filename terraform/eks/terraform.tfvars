@@ -1,6 +1,6 @@
 project = "events-app"
 
-region = "us-east-2"
+region = "us-east-1"
 username = "sethusurya"
 
 events-api-container = "sethusurya/events-api:v1.0"
